@@ -1,0 +1,20 @@
+# Dependencies & runtime logs
+node_modules/
+npm-debug.log*
+*.log
+*.tmp
+
+# Environment & secrets
+.env
+.env.*
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Local Windows launcher scripts & archives
+*.zip
+*.bat

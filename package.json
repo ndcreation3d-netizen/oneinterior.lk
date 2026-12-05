@@ -1,0 +1,22 @@
+{
+  "name": "one-interior-studio",
+  "version": "1.0.0",
+  "description": "ONE INTERIOR — Interior Design Studio Portfolio & Content Management System (Sri Lanka)",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "export:pages": "node scripts/build-pages.js"
+  },
+  "keywords": [
+    "interior-design",
+    "portfolio",
+    "cms",
+    "one-interior",
+    "sri-lanka"
+  ],
+  "license": "MIT"
+}
