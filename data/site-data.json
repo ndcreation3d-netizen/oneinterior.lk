@@ -1,0 +1,101 @@
+{
+  "brand": {
+    "name": "ONE INTERIOR",
+    "descriptor": "Interior Design Studio",
+    "domain": "oneinterior.lk",
+    "pillars": "Design • Build • Create",
+    "servicesLine": "Interior Design | Furniture | Turn key Projects",
+    "tagline": "From Concept to Completion.",
+    "location": "Sri Lanka"
+  },
+  "home": {
+    "heroTitle": "ONE INTERIOR",
+    "heroSubtitle": "Interior Design Studio",
+    "heroPillar": "Design • Build • Create",
+    "heroServices": "Interior Design | Furniture | Turn key Projects",
+    "heroTagline": "From Concept to Completion.",
+    "heroLocation": "Sri Lanka",
+    "heroSlides": [
+      {
+        "id": "hero-mxaisdis-1ae02e",
+        "image": "/uploads/1796481642847-3b6b9b-img_7229.png",
+        "caption": "ONE INTERIOR — Featured Space",
+        "category": "Interior Design"
+      }
+    ]
+  },
+  "projects": [],
+  "about": {
+    "headline": "Calm, timeless spaces crafted from concept to completion.",
+    "intro": "ONE INTERIOR is a Sri Lanka-based Interior Design Studio dedicated to shaping serene, enduring environments across residential, hospitality, and commercial commissions.",
+    "story": "Guided by quiet proportion, natural light, and honest materiality—warm lime plaster, seasoned Sri Lankan timber, travertine stone, woven cane, and botanical hues—we unite architecture, bespoke furniture making, and disciplined turnkey delivery under one roof. Every space is tailored to the people who inhabit it, moving seamlessly from first sketch to final handover.",
+    "philosophy": "Design • Build • Create — From Concept to Completion.",
+    "images": [],
+    "services": [
+      {
+        "title": "Interior Design",
+        "description": "Thoughtful spatial planning, architectural detailing, custom lighting concepts, and tactile material curation adapted to Sri Lankan climate and light."
+      },
+      {
+        "title": "Furniture",
+        "description": "Bespoke furniture designed in-studio and handcrafted with master artisans in solid teak, oak, woven cane, stone, and tailored natural upholstery."
+      },
+      {
+        "title": "Turn key Projects",
+        "description": "End-to-end project execution—from technical drawings, budgeting, and procurement to site build, joinery installation, and final styling."
+      }
+    ],
+    "process": [
+      {
+        "step": "01",
+        "title": "Concept & Dialogue",
+        "description": "Understanding how you live or work, evaluating site architecture, daylight, and defining a cohesive spatial vision."
+      },
+      {
+        "step": "02",
+        "title": "Design & Materiality",
+        "description": "Translating ideas into measured floor plans, 3D visual studies, custom joinery details, and physical material boards."
+      },
+      {
+        "step": "03",
+        "title": "Craft & Build",
+        "description": "Fabricating custom furniture pieces while managing contractors, engineers, and site quality at every milestone."
+      },
+      {
+        "step": "04",
+        "title": "Completion",
+        "description": "Placing every handcrafted object, tuning architectural lighting, and delivering a serene space ready to live in."
+      }
+    ],
+    "footerAbout": "ONE INTERIOR is an Interior Design Studio in Sri Lanka crafting architectural interiors, bespoke furniture, and complete turnkey projects — from concept to completion."
+  },
+  "contact": {
+    "studioName": "ONE INTERIOR",
+    "descriptor": "Interior Design Studio",
+    "website": "oneinterior.lk",
+    "country": "Sri Lanka",
+    "address": "Colombo, Sri Lanka",
+    "email": "hello@oneinterior.lk",
+    "phone": "+94 11 269 0410",
+    "whatsapp": "+94 77 450 0410",
+    "hours": "Monday – Saturday, 9:00 AM – 6:00 PM",
+    "instagram": "@oneinterior.lk",
+    "note": "We welcome residential interiors, boutique hospitality, custom furniture pieces, and complete turnkey project inquiries across Sri Lanka."
+  },
+  "settings": {
+    "adminPinEnabled": true,
+    "adminPin": "1212"
+  },
+  "inquiries": [
+    {
+      "id": "inq-mxai2xpr-d5343e",
+      "name": "222",
+      "email": "",
+      "phone": "0750715992",
+      "service": "Interior Design",
+      "projectRef": "",
+      "message": "222",
+      "createdAt": "2026-12-05T14:20:59.057Z"
+    }
+  ]
+}
